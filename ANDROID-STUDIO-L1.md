@@ -28,7 +28,7 @@
 >
 > Click : **FINISH**
 
-![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/183ccc7c-bdac-4734-9497-74d86204e431)
+![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/00fa1041-55fd-4ee1-8e73-9d415d103276)
 
 > Gradle Builds the Project
 
@@ -37,6 +37,10 @@
 ![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/d54e3aa1-48ee-4baa-8b5d-8333f5e46c46)
 
 > Building Completed, and now the interface will open
+
+
+***
+
 
 ### Creating Android Virtual Device
 
@@ -106,9 +110,11 @@
 
 > Can Click on the Start Button (Play Button)
 
-![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/9a9f1c2f-0a52-49a0-9761-cb7951e55537)
+![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/7749a7ac-6574-4de2-9a40-346ed23583df)
 
-![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/90a8b84a-3f4f-44b4-a816-e417ccdd61e3)
+
+***
+
 
 ### Exploring the Created Application
 
@@ -139,13 +145,34 @@
 ![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/87ce2b57-30b0-4ef9-9e3a-c5834d699545)
 
 > Developer Mode
+
+- Click : `RUN`
+
+![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/dfc68a16-68c9-46e8-88c5-b0239f78de2a)
+
+![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/ab8c2a55-012c-4aeb-bcd8-61d31e51b480)
+
+![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/1985ea6c-8de4-453b-a033-a6008b37e26f)
+
+![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/66078925-a3be-4ac7-a940-e32a45f2c7a6)
+
+> Click : Email icon -----> Snackbar Message is shown in the Application.
+
+***
+
  
 ### Debug
 
 ![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/9a1241c6-aa14-48c9-9b17-ad4462a651ab)
 
+![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/959b9a58-322a-422c-8198-7d10d27f7529)
+
+![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/6e9199a0-6144-411a-946f-843bacfa088b)
+
 > Click on Debug Button
 
+
+***
 
 
 
