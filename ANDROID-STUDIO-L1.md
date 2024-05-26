@@ -8,9 +8,9 @@
 
 > Click : **NEW PROJECT**
 
-![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/88c993c2-c84d-4b40-bf41-d783df64ab31)
+![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/723e625e-f550-4c42-9954-6c6a1da91ad4)
 
-> Click : EMPTY ACTIVITY
+> Click : BASIC VIEWS ACTIVITY
 >
 > Click : NEXT
 
@@ -22,7 +22,7 @@
 >
 >   - Give the Same Location where the Application was saved
 > 
->   - Leaving Language as Default
+>   - Select : Language : `JAVA`
 > 
 >   - SDK : API 24 ("Nougat" ; Android 7.0) ---> Better Compatibility
 >
