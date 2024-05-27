@@ -190,3 +190,5 @@ adb shell   --------------------------------> # Open Android Emulator Shell (Wor
 >
 > ![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/1a34de56-0431-428a-956f-62b9fbdd7357)
 
+
+***
