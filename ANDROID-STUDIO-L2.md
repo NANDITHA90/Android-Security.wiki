@@ -186,6 +186,10 @@ adb shell   --------------------------------> # Open Android Emulator Shell (Wor
 
 > GOT CREATED / ADDED
 
+![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/aa748475-2ad8-4afa-b63a-536ff5aa1f1a)
+
+> CONTENT WITHIN THE FILE
+
 > BEFORE - the somefile.txt file was not present in the SDCARD location
 >
 > ![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/1a34de56-0431-428a-956f-62b9fbdd7357)
