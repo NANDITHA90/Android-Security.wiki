@@ -28,6 +28,15 @@
 
 ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/8b018b6f-de5f-46fa-a461-5b0c695c2b5a)
 
+![Screenshot 2024-05-28 200338](https://github.com/NANDITHA90/Android-Security/assets/85455463/391663ed-0676-44bb-bd58-d57feb92d143)
+
+> IT'LL ASK FOR USERS PERMISSION TO ACCESS CONTACTS
+
+![Screenshot 2024-05-28 200417](https://github.com/NANDITHA90/Android-Security/assets/85455463/1c76032c-08d1-44a0-852b-39bc08d0d80d)
+
+> USER ACCEPTS AND CONTACTS IS ACCESSED
+
+
 ## DATABASE
 
 ### DATABASE LOCATION
