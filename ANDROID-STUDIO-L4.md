@@ -135,6 +135,8 @@
 
 - Command : 
 
+![Screenshot 2024-05-28 222723](https://github.com/NANDITHA90/Android-Security/assets/85455463/ff721474-cc2d-495d-87f6-7224ec5fd832)
+
    - `sqlite3 "D:\Android Studio\bin\EmailProvider.db"`
 
 ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/304274d0-56f8-4532-ae52-92b62bb64f75)
