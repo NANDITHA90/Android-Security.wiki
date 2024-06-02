@@ -335,6 +335,8 @@ Developer must have Hardcoded the Vendor Key somewhere in the Code.
 > --- NO PERMISSIONS are given to write to any internal storage (For this Version)
 
 
+***
+
 
 
 
