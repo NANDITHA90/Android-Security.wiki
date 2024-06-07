@@ -148,6 +148,8 @@ To BYPASS the OS Level Check, We need to generate a Certificate with a Proxy Too
     - `frida-ps -U`
     - `adb shell pm list packges`
 
+      > ![image](https://github.com/NANDITHA90/Android-Security/assets/85455463/f563ed27-4346-4ddc-b46c-dd4dc3a5b4d9)
+
       > ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/bf50ce43-00bf-4c28-a87f-eb537c7e1495)
 
     - `frida -Uf com.android.quicksearchbox -l unpin.js --no-pause`
